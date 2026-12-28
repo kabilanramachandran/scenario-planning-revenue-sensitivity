@@ -5,8 +5,10 @@
 By **Kabilan Ramachandran** — FP&A Analyst / Senior Accountant · MSc Business Analysis · CIMA in progress (Management Case Study level) · 7+ years UAE & Sri Lanka finance
 Category: FP&A & Forecasting · Tools: Python, pandas
 
+> Run it, read the output, check the numbers yourself.
+
 ![Revenue Scenario Planning & Sensitivity — dashboard summary from sample data](outputs/dashboard.png)
-*Dashboard computed from this project's synthetic sample data by running the code — KPI cards, chart and detail view. Not real company results.*
+*Computed from synthetic sample data by running the code. Not real company results.*
 
 ![Revenue Scenario Planning & Sensitivity — chart from sample data](outputs/chart.png)
 *Chart computed from this project's synthetic sample data by running the code — not real company results.*
